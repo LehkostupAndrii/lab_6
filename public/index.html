@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Андрій Легкоступ — Резюме</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <div class="interface-control">
+            <button id="theme-btn" class="control-btn">Toggle Theme</button>
+        </div>
+
+        <div class="resume-grid">
+            <main class="main-section">
+                <header class="profile-header">
+                    <h1>Андрій Легкоступ</h1>
+                    <p class="lead-text">Молодший спеціаліст із кібербезпеки / Web-інтегратор</p>
+                </header>
+
+                <section class="resume-block">
+                    <h2>Про себе</h2>
+                    <p>Студент кафедри захисту інформації. Займаюся вивченням архітектури комп'ютерних систем, базових концепцій безпеки мереж та сучасних технологій веб-розробки. Орієнтований на отримання практичного досвіду у сфері безпеки веб-додатків та адміністрування систем.</p>
+                </section>
+
+                <section class="resume-block">
+                    <h2>Освіта</h2>
+                    <div class="timeline-item">
+                        <div class="timeline-meta">
+                            <span class="institution">НУ "Львівська Політехніка"</span>
+                            <span class="period">2024 — 2028</span>
+                        </div>
+                        <p class="sub-text">Інститут комп'ютерних технологій, автоматики та метрології (ІКТА)</p>
+                        <p class="sub-text">Спеціальність: 125 Кібербезпека та захист інформації (Група КБ-205)</p>
+                    </div>
+                </section>
+
+                <section class="resume-block">
+                    <h2>Професійні навички</h2>
+                    <ul class="skills-grid">
+                        <li><strong>Веб-розмітка:</strong> HTML5 & CSS3 (Семантика, Box Model, Flexbox/Grid)</li>
+                        <li><strong>Контроль версій:</strong> Локальний Git, хмарний хостинг GitHub</li>
+                        <li><strong>Програмування:</strong> Скрипти на Python, основи алгоритмізації на C++</li>
+                        <li><strong>Мережі:</strong> Моделювання та захист інфраструктури в Cisco Packet Tracer</li>
+                    </ul>
+                </section>
+
+                <section class="resume-block">
+                    <h2>Відгуки з сервера (API)</h2>
+                    <div id="comments-box" class="comments-container">Завантаження коментарів...</div>
+                </section>
+            </main>
+
+            <aside class="sidebar-section">
+                <section class="sidebar-block">
+                    <h2>Контакти</h2>
+                    <ul class="contact-list">
+                        <li><span class="label">Email:</span> <a href="mailto:andrii.lehkostup.kb.2024@lpnu.ua">andrii.lehkostup.kb.2024@lpnu.ua</a></li>
+                        <li><span class="label">Телефон:</span> <a href="tel:+380979851658">+380 (97) 985-16-58</a></li>
+                        <li><span class="label">Локація:</span> Львів, Україна</li>
+                    </ul>
+                    <button id="open-modal-btn" class="action-btn">Зворотній зв'язок</button>
+                </section>
+
+                <section class="sidebar-block">
+                    <h2>Особисті якості</h2>
+                    <ul class="simple-list">
+                        <li>Критичне та аналітичне мислення</li>
+                        <li>Уважність до деталей при написанні коду та аналізі логів</li>
+                        <li>Висока здатність до самостійного пошуку інформації</li>
+                        <li>Вміння ефективно взаємодіяти всередині команди</li>
+                    </ul>
+                </section>
+
+                <section class="sidebar-block">
+                    <h2>Володіння мовами</h2>
+                    <ul class="simple-list">
+                        <li>Українська — рідна</li>
+                        <li>російська</li>
+                        <li>Англійська — Intermediate (B1)</li>
+                    </ul>
+                </section>
+            </aside>
+        </div>
+
+        <footer class="app-footer">
+            <p>© 2026 Андрій Легкоступ. Платформа побудована на базі Node.js & Express.</p>
+            <p id="system-info" class="sys-info"></p>
+        </footer>
+    </div>
+
+    <div id="modal-overlay" class="modal-overlay">
+        <div class="modal-window">
+            <button id="close-modal-btn" class="close-btn">&times;</button>
+            <h3>Надіслати повідомлення</h3>
+            
+            <form id="feedback-form">
+                <div class="form-group">
+                    <input type="text" id="form-name" placeholder="Ваше ім'я" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="form-email" placeholder="Ваш Email" required>
+                </div>
+                <div class="form-group">
+                    <input type="textarea" id="form-message" placeholder="Текст повідомлення..." required></input>
+                </div>
+                <button type="submit" class="submit-btn">Відправити через сервер</button>
+            </form>
+            <div id="form-status" class="status-msg"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
